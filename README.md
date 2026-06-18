@@ -37,6 +37,10 @@ npm test
 npm run build
 ```
 
+## Deploy
+
+The repository includes a GitHub Pages workflow. After Pages is enabled with GitHub Actions as the source, every push to `main` builds and publishes the dashboard.
+
 ## Project structure
 
 ```text
